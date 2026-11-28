@@ -19,8 +19,7 @@ Cloud platform engineer based in Delhi. I design and run secure, reliable infras
 - [The GCP Confidential VM Configuration That Silently Leaks Your AI Model Secrets](https://blog.aicademy.ac/gcp-confidential-vm-hidden-gotcha) · Sep 16, 2026
 - [Deploying Secure AI: A Deep Dive into GCP Confidential VM `g4-standard-48`](https://blog.aicademy.ac/gcp-confidential-vm-deep-dive) · Sep 15, 2026
 - [How CloudFormation Express Mode Finally Accelerates Your Infrastructure Deployments](https://blog.aicademy.ac/aws-cloudformation-express) · Sep 14, 2026
-- [The Docker &#39;Hardened Images&#39; Myth: Why Your Default Images Aren&#39;t Production-Ready](https://blog.aicademy.ac/docker-hardened-images-myth) · Sep 13, 2026
-<!-- BLOG-POST-LIST:END -->
+- [The Docker &#39;Hardened Images&#39; Myth: Why Your Default Images Aren&#39;t Production-Ready](https://blog.aicademy.ac/docker-hardened-images-myth) · Sep 13, 2026<!-- BLOG-POST-LIST:END -->
 
 [All writing →](https://kamal.sh/writing)
 
