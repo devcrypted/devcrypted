@@ -14,7 +14,8 @@ Cloud platform engineer based in Delhi. I design and run secure, reliable infras
 
 **Recent writing**
 
-<!-- BLOG-POST-LIST:START -->- [Debunking the Performance Myth of Confidential Computing for AI Workloads](https://blog.aicademy.ac/gcp-confidential-vm-performance-myth) · Sep 17, 2026
+<!-- BLOG-POST-LIST:START -->
+- [Debunking the Performance Myth of Confidential Computing for AI Workloads](https://blog.aicademy.ac/gcp-confidential-vm-performance-myth) · Sep 17, 2026
 - [The GCP Confidential VM Configuration That Silently Leaks Your AI Model Secrets](https://blog.aicademy.ac/gcp-confidential-vm-hidden-gotcha) · Sep 16, 2026
 - [Deploying Secure AI: A Deep Dive into GCP Confidential VM `g4-standard-48`](https://blog.aicademy.ac/gcp-confidential-vm-deep-dive) · Sep 15, 2026
 - [How CloudFormation Express Mode Finally Accelerates Your Infrastructure Deployments](https://blog.aicademy.ac/aws-cloudformation-express) · Sep 14, 2026

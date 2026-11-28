@@ -17,6 +17,6 @@ jobs:
         with:
           feed_list: "https://kamal.sh/rss.xml"
           max_post_count: 5
-          template: "- [$title]($url) · $date$newline"
+          template: "$newline- [$title]($url) · $date"
           date_format: "mmm d, yyyy"
           commit_message: "chore: update recent writing"
