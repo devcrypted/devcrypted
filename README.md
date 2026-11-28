@@ -15,11 +15,11 @@ Cloud platform engineer based in Delhi. I design and run secure, reliable infras
 **Recent writing**
 
 <!-- BLOG-POST-LIST:START -->
-- [Debunking the Performance Myth of Confidential Computing for AI Workloads](https://blog.aicademy.ac/gcp-confidential-vm-performance-myth) · Sep 17, 2026
-- [The GCP Confidential VM Configuration That Silently Leaks Your AI Model Secrets](https://blog.aicademy.ac/gcp-confidential-vm-hidden-gotcha) · Sep 16, 2026
-- [Deploying Secure AI: A Deep Dive into GCP Confidential VM `g4-standard-48`](https://blog.aicademy.ac/gcp-confidential-vm-deep-dive) · Sep 15, 2026
-- [How CloudFormation Express Mode Finally Accelerates Your Infrastructure Deployments](https://blog.aicademy.ac/aws-cloudformation-express) · Sep 14, 2026
-- [The Docker &#39;Hardened Images&#39; Myth: Why Your Default Images Aren&#39;t Production-Ready](https://blog.aicademy.ac/docker-hardened-images-myth) · Sep 13, 2026<!-- BLOG-POST-LIST:END -->
+- [Shave 4 Minutes Off Your CI/CD Build Time With One Go Cache Flag](https://blog.aicademy.ac/optimize-go-cache-github-actions-build-time) · Nov 12, 2026
+- [Why Your Self-Managed AlloyDB Queries Are Probably Hitting Memory Limits &lpar;And How to Audit Them via Omni UI&rpar;](https://blog.aicademy.ac/audit-alloydb-omni-memory-limits-web-ui) · Nov 11, 2026
+- [Avert a Cross-Account Identity Crisis With One OpenTofu `assume` Helper Function](https://blog.aicademy.ac/opentofu-assume-helper-cross-account-safety) · Nov 10, 2026
+- [Why Your OpenTofu Windows ARM64 Builds Are Probably Executing x86 Emulation &lpar;And How to Audit Them&rpar;](https://blog.aicademy.ac/audit-opentofu-windows-arm64-emulation) · Nov 9, 2026
+- [Cut Your Infrastructure Syntax Errors to Zero With OpenTofu 1.13.0 Built-in Linting](https://blog.aicademy.ac/opentofu-1-13-built-in-linting-zero-errors) · Nov 8, 2026<!-- BLOG-POST-LIST:END -->
 
 [All writing →](https://kamal.sh/writing)
 
