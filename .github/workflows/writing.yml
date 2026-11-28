@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://kamal.sh/rss.xml"
+          feed_list: "https://blog.aicademy.ac/feed.xml"
           max_post_count: 5
           template: "$newline- [$title]($url) · $date"
           date_format: "mmm d, yyyy"
