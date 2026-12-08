@@ -15,11 +15,11 @@ Cloud platform engineer based in Delhi. I design and run secure, reliable infras
 **Recent writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [The eBPF Socket Filter Parameter That Silently Truncates Ring Buffers](https://blog.aicademy.ac/ebpf-socket-filter-truncates-ring-buffers) · Dec 8, 2026
 - [One Docker Command That Spawns Lightweight Kubernetes 1.37 Clusters via VMM](https://blog.aicademy.ac/one-docker-command-spawns-k8s-137-vmm) · Dec 7, 2026
 - [How an OpenTofu Dynamic Provider Loop Dropped Our Production DNS](https://blog.aicademy.ac/opentofu-dynamic-provider-loop-dns-outage) · Dec 6, 2026
 - [Why Your OpenTofu 1.9 Provider Blocks Allow Undefined Modules](https://blog.aicademy.ac/audit-opentofu-19-undefined-provider-blocks) · Dec 5, 2026
-- [The OpenTofu 1.9 `-exclude` Flag That Silently Leaves Residual Resources](https://blog.aicademy.ac/opentofu-19-exclude-flag-residual-resources) · Dec 4, 2026
-- [Cut 80% of Multi-Region Provider Boilerplate With OpenTofu 1.9](https://blog.aicademy.ac/cut-multi-region-boilerplate-opentofu-19) · Dec 3, 2026<!-- BLOG-POST-LIST:END -->
+- [The OpenTofu 1.9 `-exclude` Flag That Silently Leaves Residual Resources](https://blog.aicademy.ac/opentofu-19-exclude-flag-residual-resources) · Dec 4, 2026<!-- BLOG-POST-LIST:END -->
 
 [All writing →](https://kamal.sh/writing)
 
