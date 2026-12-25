@@ -15,11 +15,11 @@ Cloud platform engineer based in Delhi. I design and run secure, reliable infras
 **Recent writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [How an Unhandled SIGTERM Killed 40 In-Flight Pipeline Releases](https://blog.aicademy.ac/unhandled-sigterm-killed-in-flight-pipeline-releases) · Dec 25, 2026
+- [Why Your Custom GitHub Runner Pools Are Exposing Uncleaned Temporary Secrets](https://blog.aicademy.ac/audit-custom-github-runner-pools-temporary-secrets) · Dec 24, 2026
 - [The Runner Scale Set Client Config That Causes Race Condition Crashes](https://blog.aicademy.ac/runner-scale-set-client-config-race-condition-crashes) · Dec 23, 2026
 - [Build Bare-Metal GitHub Runners 5x Faster with the Runner Scale Set Client](https://blog.aicademy.ac/build-bare-metal-github-runners-scale-set-client) · Dec 22, 2026
-- [Why Your Internal Developer Portal Vending Machine Creates Governance Drift](https://blog.aicademy.ac/why-idp-vending-machine-creates-governance-drift) · Dec 21, 2026
-- [Debugging Jupyter Notebooks via Terminal: Antigravity CLI vs Classic SSH](https://blog.aicademy.ac/antigravity-cli-vs-ssh-jupyter-debugging) · Dec 20, 2026
-- [The sysctl Parameter That Halves Your Linux Network Stack Buffer Allocation](https://blog.aicademy.ac/sysctl-parameter-halves-linux-network-buffer) · Dec 19, 2026<!-- BLOG-POST-LIST:END -->
+- [Why Your Internal Developer Portal Vending Machine Creates Governance Drift](https://blog.aicademy.ac/why-idp-vending-machine-creates-governance-drift) · Dec 21, 2026<!-- BLOG-POST-LIST:END -->
 
 [All writing →](https://kamal.sh/writing)
 
