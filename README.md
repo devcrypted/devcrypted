@@ -15,11 +15,11 @@ Cloud platform engineer based in Delhi. I design and run secure, reliable infras
 **Recent writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [5 Platform Scorecard Anti-Patterns That Distort Engineering Velocity](https://blog.aicademy.ac/audit-internal-developer-portal-scorecards) · Jan 1, 2027
 - [The `azure.yaml` Host Attribute That Exposes AI Key Vault Secrets](https://blog.aicademy.ac/azure-yaml-host-attribute-exposes-key-vault-secrets) · Dec 31, 2026
 - [One `azd` Command That Spawns Local Agent Inspector Workflows](https://blog.aicademy.ac/one-azd-command-spawns-local-agent-inspector) · Dec 30, 2026
 - [The Ansible `async` Directive Parameter That Secretly Hangs Remote Execution](https://blog.aicademy.ac/ansible-async-directive-parameter-hangs-execution) · Dec 29, 2026
-- [Cut OTLP Trace Volume by 70% Without Sacrificing Diagnostic Context](https://blog.aicademy.ac/cut-otlp-trace-volume-70-percent-without-losing-context) · Dec 28, 2026
-- [Audit Your Control Plane Nodes for Kubernetes 1.37.3 Memory Leaks in 5 Minutes](https://blog.aicademy.ac/audit-k8s-1373-control-plane-memory-leaks) · Dec 27, 2026<!-- BLOG-POST-LIST:END -->
+- [Cut OTLP Trace Volume by 70% Without Sacrificing Diagnostic Context](https://blog.aicademy.ac/cut-otlp-trace-volume-70-percent-without-losing-context) · Dec 28, 2026<!-- BLOG-POST-LIST:END -->
 
 [All writing →](https://kamal.sh/writing)
 
